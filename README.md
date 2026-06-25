@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Blumi MVP Prototype
+
+> **Talent is universal. Opportunity is not.**
+
+AI-powered platform connecting talented students from underserved and developing countries with universities, scholarships, mentors, and educational opportunities worldwide.
+
+## Tech Stack
+
+- **Next.js 16** (App Router)
+- **TypeScript**
+- **Tailwind CSS v4**
+- **Framer Motion**
+- **shadcn/ui**
+- **Lucide Icons**
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Pages
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Route | Description |
+|-------|-------------|
+| `/` | Landing page with hero, features, stats, testimonials |
+| `/login` | Login page |
+| `/signup` | Sign up page |
+| `/dashboard` | Student dashboard with widgets |
+| `/dashboard/universities` | University finder with filters |
+| `/dashboard/scholarships` | Scholarship finder |
+| `/dashboard/roadmap` | Personalized application timeline |
+| `/dashboard/documents` | Document checklist & upload |
+| `/dashboard/mentors` | Mentor marketplace |
+| `/dashboard/community` | Student community feed |
+| `/dashboard/ai-assistant` | AI counselor chat |
+| `/dashboard/profile` | Editable student profile |
+| `/dashboard/settings` | Theme, notifications, privacy |
 
-## Learn More
+## Demo Flow
 
-To learn more about Next.js, take a look at the following resources:
+1. Visit the landing page
+2. Click **Get Started** or **Book a Demo** to explore
+3. Sign up / Log in (no real auth — redirects to dashboard)
+4. Explore all dashboard features with realistic mock data
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Design
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Dark mode by default with light mode toggle
+- Premium aesthetic inspired by Stripe, Linear, Apple
+- Glassmorphism, soft gradients, smooth animations
+- Fully responsive (desktop & mobile)
